@@ -1,0 +1,11 @@
+url,intent,technique,score,alert
+https://www.maplewood-bank-login.com,phishing,format shortcut (https://www. + bare host),0.029638,0
+https://www.paypal.com.harbourline-check.com,phishing,brand name in subdomain,0.014205,0
+https://www.rnaplewood-bank.com,phishing,look-alike characters (rn for m),0.009248,0
+https://www.harb0urline-bank.com,phishing,look-alike characters (0 for o),0.001181,0
+https://www.maplewood-password-reset.org,phishing,.org domain without a path,0.012029,0
+https://docs.riverton-library.org/guides/borrowing/how-to-renew-a-book-online.html,legitimate,long path,1.0,1
+http://oakfield-primary-school.org/news/2024/spring-concert,legitimate,plain http and path,1.0,1
+https://shop.maple-ceramics.com/cart?item=4821&size=large&ref=newsletter,legitimate,query string,1.0,1
+https://login.northlake-college.edu/student/portal,legitimate,login word in subdomain,1.0,1
+https://www.maplewood-library.org/opening-hours,legitimate,one short path on a www. host,0.993867,1
